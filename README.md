@@ -1,0 +1,3 @@
+This repository contains SQL scripts for managing a users table in MySQL. The myFirstSQL_users.sql file includes table creation, inserting sample data, updating and deleting records with conditions, and using LIMIT to control how many rows are affected.
+
+I’m finding MySQL a bit challenging to navigate right now. Whenever I click Execute, the result grid updates, but it ends up duplicating all the data.
